@@ -1,0 +1,41 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12.3"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Check dependencies
+        run: pip check
+
+      - name: Run tests
+        run: python -m pytest tests/ -v
+
+      - name: Check model quality
+        run: |
+          python -m pipeline.clean_artifacts
+          python -m pipeline.prepare_step
+          python -m pipeline.train_step
+          python -m pipeline.evaluate_step
+          python -m pipeline.validate_step

@@ -1,0 +1,16 @@
+{
+    "baseline": {
+        "macro_f1": 0.8507193161918232,
+        "accuracy": 0.85,
+        "eval_macro_f1": 0.9365079365079365,
+        "eval_accuracy": 0.9375,
+        "invalid_rejection_rate": 1.0
+    },
+    "candidate": {
+        "macro_f1": 0.8350381980102151,
+        "accuracy": 0.835,
+        "eval_macro_f1": 0.8740079365079365,
+        "eval_accuracy": 0.875,
+        "invalid_rejection_rate": 1.0
+    }
+}

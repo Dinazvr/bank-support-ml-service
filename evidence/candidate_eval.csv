@@ -1,0 +1,21 @@
+id,text,case_type,expected_label,predicted_label,expected_status,actual_status,is_correct
+eval2_001,За обслуживание карточки удержали неожиданно большую сумму,normal,cards,cards,200,200,True
+eval2_002,В торговом центре не удалось рассчитаться банковской карточкой,normal,cards,technical_support,200,200,False
+eval2_003,Могу ли я пользоваться накопленными баллами при оплате товаров?,normal,cards,cards,200,200,True
+eval2_004,Остался без работы и не могу вносить платежи по кредиту,normal,loans,loans,200,200,True
+eval2_005,Хочу заменить несколько действующих займов одним,normal,loans,cards,200,200,False
+eval2_006,Банк одобрил меньшую сумму кредита чем я запрашивал,normal,loans,loans,200,200,True
+eval2_007,Получатель утверждает что перечисленные мной средства не поступили,normal,transfers,transfers,200,200,True
+eval2_008,Нужно переслать деньги родственнику на его банковский счёт,normal,transfers,transfers,200,200,True
+eval2_009,Введены неверные реквизиты получателя при отправке платежа,normal,transfers,transfers,200,200,True
+eval2_010,При открытии мобильного банка экран остаётся пустым,normal,technical_support,technical_support,200,200,True
+eval2_011,После смены телефона система не позволяет войти в профиль,normal,technical_support,technical_support,200,200,True
+eval2_012,Веб-версия банка постоянно зависает при загрузке страниц,normal,technical_support,technical_support,200,200,True
+eval2_013,В приложении хочу установить ограничение на покупки по карточке,boundary,cards,cards,200,200,True
+eval2_014,Не устраивает размер ежемесячного платежа за кредитный автомобиль,boundary,loans,loans,200,200,True
+eval2_015,При перечислении средств с карты банк удержал комиссию за перевод,boundary,transfers,transfers,200,200,True
+eval2_016,Не удаётся войти в приложение для просмотра кредитного договора,boundary,technical_support,technical_support,200,200,True
+eval2_017,,invalid,,,422,422,True
+eval2_018,     ,invalid,,,422,422,True
+eval2_019,987654321,invalid,,,422,422,True
+eval2_020,*&%$#@,invalid,,,422,422,True

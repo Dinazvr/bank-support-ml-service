@@ -1,0 +1,17 @@
+.git/
+.venv/
+.venv-airflow/
+.airflow/
+.vscode/
+.env
+__pycache__/
+**/__pycache__/
+*.pyc
+mlflow.db*
+mlruns/
+mlartifacts/
+artifacts/
+data/
+eval/
+dags/
+tests/

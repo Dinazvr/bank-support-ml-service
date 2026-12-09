@@ -1,0 +1,11 @@
+{
+    "selected_model": "baseline",
+    "metrics": {
+        "macro_f1": 0.8507193161918232,
+        "accuracy": 0.85,
+        "eval_macro_f1": 0.9365079365079365,
+        "eval_accuracy": 0.9375,
+        "invalid_rejection_rate": 1.0
+    },
+    "quality_gate": "PASS"
+}

@@ -1,0 +1,12 @@
+{
+    "total_requests": 20,
+    "successful_requests": 16,
+    "rejected_requests": 4,
+    "server_errors": 0,
+    "server_error_rate": 0.0,
+    "avg_latency_ms": 3.098,
+    "p95_latency_ms": 4.977,
+    "max_latency_ms": 18.351,
+    "monitoring_status": "OK",
+    "alerts": []
+}
